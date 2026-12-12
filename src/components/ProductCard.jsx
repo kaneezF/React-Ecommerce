@@ -46,7 +46,8 @@ import "./ProductCard.css";
 import products from "../data/products";
 import { Link } from "react-router-dom";
 
-export default function ProductCard({limit}) {
+export default function ProductCard({limit , prodToDisplay}) {
+  // each product will have its own selectedColor 
   const [selectedColors, setSelectedColors] = useState({});
 
   const handleColorClick = (productId, color) => {
@@ -57,7 +58,7 @@ export default function ProductCard({limit}) {
   };
 
   // **If limit is passed, show only limited items**
-  const itemsToShow = limit ? products.slice(0, limit) : products;
+  const itemsToShow = prodToDisplay || (limit ? products.slice(0, limit) : products);
 
   return (
     <>
