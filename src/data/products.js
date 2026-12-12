@@ -5,7 +5,7 @@ const products = [
     id: 1,
     imageClass: "img-first",
     category: "Casual",
-    name: "Bohemian Rhapsody Attire",
+    name: "Crop Top",
     price: 145.5,
     sizes: ["XL", "L", "M", "S", "XS"],
     colors: ["black", "green", "red", "white"],
@@ -25,7 +25,7 @@ const products = [
     id: 2,
     imageClass: "img-second",
     category: "Casual",
-    name: "Bohemian Rhapsody Attire",
+    name: "Polka dot Shirt",
     price: 120,
     sizes: ["XL", "L", "M", "S", "XS"],
     colors: ["black", "green", "red"],
@@ -35,9 +35,9 @@ const products = [
       red: "second_thumbnail_red.jpg",
     },
     new_description:
-      "Command attention and redefine authority with our Bohemian Rhapsody Attire – a collection tailored to empower the modern woman. Immerse yourself in a fusion of sleek design and undeniable confidence as you slip into our meticulously crafted suits. With sharp lines, sophisticated cuts, and attention to detail, each piece in this ensemble exudes professionalism without compromising on style. From the office to high-powered meetings, our Bohemian Rhapsody Attire is more than clothing; it’s a statement of strength, ambition, and unwavering elegance, ensuring you stride into any professional setting with unparalleled grace and authority.",
+      "Command attention and redefine authority with our Polka dot Shirt – a collection tailored to empower the modern woman. Immerse yourself in a fusion of sleek design and undeniable confidence as you slip into our meticulously crafted suits. With sharp lines, sophisticated cuts, and attention to detail, each piece in this ensemble exudes professionalism without compromising on style. From the office to high-powered meetings, our dress is more than clothing; it’s a statement of strength, ambition, and unwavering elegance, ensuring you stride into any professional setting with unparalleled grace and authority.",
     description:
-      "From the office to high-powered meetings, our Bohemian Rhapsody Attire is more than clothing; it’s a statement of strength, ambition, and unwavering elegance, ensuring you stride into any professional setting with unparalleled grace and authority.",
+      "From the office to high-powered meetings, our Polka dot Shirt is more than clothing; it’s a statement of strength, ambition, and unwavering elegance, ensuring you stride into any professional setting with unparalleled grace and authority.",
   },
 
   {
